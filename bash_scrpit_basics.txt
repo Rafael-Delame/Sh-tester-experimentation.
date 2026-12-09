@@ -1,0 +1,39 @@
+# echo "The activity generator"
+# read -p "What is your name? " name
+
+# activity[0]="Football"
+# activity[1]="Table Tennis"
+# activity[2]="8 Ball Pool"
+# activity[3]="PS5"
+# activity[4]="Blackjack"
+
+# array_length=${#activity[@]}
+# index=$(($RANDOM % $array_length))
+
+# echo "Hi" $name, "would you like to play" ${activity[$index]}"?"
+# read -p "Answer: " answer
+
+# for fruit in apple banana cherry; do
+#   echo "I like $fruit"
+# done
+
+# for number in {1..5}; do
+#   echo "Number: $number"
+# done
+
+# count=1
+# while [ $count -le 5 ]; do
+#   echo "Count: $count"
+#   count=$((count + 1))
+# done
+
+# read -p "Give me a number: " number
+# if [ $number -gt 10 ];
+# then
+# 	echo "Your number is greater than 10."
+# elif [ $number == 10 ]
+# then
+#  	echo "Your number is equal to 10."
+# else 
+# 	echo "Your number is smaller than 10."
+# fi
