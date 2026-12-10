@@ -6,13 +6,13 @@
 /*   By: rdelame <rdelame@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/09 18:42:32 by rdelame           #+#    #+#             */
-/*   Updated: 2026/12/09 19:58:20 by rdelame          ###   ########.fr       */
+/*   Updated: 2026/12/10 00:32:25 by rdelame          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-int operation(int number)
+int ft_toupper(int c)
 {
-	if (number >= 5)
-		return (0);
-	return (1);
+	if (c >= 97 && c <= 122)
+		c -= 32;
+	return (c);
 }
